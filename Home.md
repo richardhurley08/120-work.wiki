@@ -1,1 +1,3 @@
 - Richard Hurley, 50 [HW-3 readme](https://github.com/richardhurley08/120-work/tree/master/HW-3) - [Live "Hello World!" Sketch](https://richardhurley08.github.io/120-work/HW-3/)
+
+- Richard Hurley, 50 [HW-4 readme] (https://github.com/richardhurley08/120-work/blob/master/HW-4) - [Live "sketch"](https://richardhurley08.github.io/120-work/HW-4/)
