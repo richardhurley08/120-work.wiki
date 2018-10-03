@@ -4,4 +4,4 @@
 
 - Richard Hurley, 50 [HW-5 readme](https://github.com/richardhurley08/120-work/blob/master/HW-5/readme.md) - [Live "Animation"](https://richardhurley08.github.io/120-work/HW-5/)
 
-- Richard Hurley, 50 [HW-5 readme](https://github.com/richardhurley08/120-work/blob/master/HW-6/readme.md) - [Live "Animation"](https://richardhurley08.github.io/120-work/HW-6/)
+- Richard Hurley, 50 [HW-6 readme](https://github.com/richardhurley08/120-work/blob/master/HW-6/readme.md) - [Live "Animation"](https://richardhurley08.github.io/120-work/HW-6/)
