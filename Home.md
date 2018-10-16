@@ -8,4 +8,4 @@
 
 - Richard Hurley, 50 [HW-7 readme](https://github.com/richardhurley08/120-work/blob/master/HW-7/readme.md) - [Live "Animation"](https://richardhurley08.github.io/120-work/HW-7/)
 
-- Richard Hurley, 50 [HW-8 readme](https://github.com/richardhurley08/120-work/blob/master/HW-8/readme.md) - [Live "Animation"](https://richardhurley08.github.io/120-work/HW-8/
+- Richard Hurley, 50 [HW-8 readme](https://github.com/richardhurley08/120-work/blob/master/HW-8/readme.md) - [Live "Animation"](https://richardhurley08.github.io/120-work/HW-8/)
