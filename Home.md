@@ -15,3 +15,6 @@
 - Richard Hurley, 50 [HW-11 readme](https://github.com/richardhurley08/120-work/blob/master/HW-11/readme.md) - [Live "Animation"](https://richardhurley08.github.io/120-work/HW-11/)
 
 - Richard Hurley, 50 [HW-12 readme](https://github.com/richardhurley08/120-work/blob/master/HW-12/readme.md) - [Live "Animation"](https://richardhurley08.github.io/120-work/HW-12/)
+
+- Richard Hurley, 50 [Proposal](https://github.com/richardhurley08/120-work/blob/master/Proposal/readme.md)
+
